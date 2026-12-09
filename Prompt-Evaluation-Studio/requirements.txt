@@ -1,0 +1,8 @@
+# Prompt Evaluation Studio - runtime dependencies
+# Streamlit is pinned to the range the UI was built and tested against
+# (keyed containers via st.container(key=...) and st.components.v1.html).
+streamlit>=1.40,<1.50
+groq>=0.11.0
+plotly>=5.20.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
